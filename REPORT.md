@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# NEGATIVEUNL_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/ledger-data/ledger-object-types/negativeunl
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: disabled_validators, ledger_index, sequence_field, to_disable, to_reenable, list_flags
